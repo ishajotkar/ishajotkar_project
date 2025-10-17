@@ -1,0 +1,21 @@
+# Ignore composer vendor directory
+/vendor/
+
+# Ignore node modules if you ever use npm
+/node_modules/
+
+# Ignore environment and configuration files
+/.env
+
+# Ignore system or temp files
+.DS_Store
+Thumbs.db
+*.log
+*.bak
+
+# Ignore IDE/editor settings
+.vscode/
+.idea/
+
+# Ignore uploads if not needed in repo
+/uploads/
